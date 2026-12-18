@@ -1,0 +1,25 @@
+import unittest
+from raft_node import RaftNode
+from leader_election import LeaderElection
+from log_compaction import LogCompaction
+from state_machine import StateMachine
+
+class TestRunner(unittest.TestCase):
+    def test_raft_node(self):
+        node = RaftNode()
+        self.assertIsNotNone(node)
+
+    def test_leader_election(self):
+        election = LeaderElection()
+        self.assertIsNotNone(election)
+
+    def test_log_compaction(self):
+        compaction = LogCompaction()
+        self.assertIsNotNone(compaction)
+
+    def test_state_machine(self):
+        state_machine = StateMachine()
+        self.assertIsNotNone(state_machine)
+
+if __name__ == '__main__':
+    unittest.main()

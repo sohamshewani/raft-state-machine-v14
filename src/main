@@ -1,0 +1,11 @@
+from raft_node import RaftNode
+from leader_election import LeaderElection
+from log_compaction import LogCompaction
+from state_machine import StateMachine
+
+if __name__ == '__main__':
+    # Example usage
+    node = RaftNode()
+    leader_election = LeaderElection()
+    log_compaction = LogCompaction()
+    state_machine = StateMachine()
